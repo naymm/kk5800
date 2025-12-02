@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { ChevronDown } from "lucide-react";
 import heroVideo from "@/assets/videokk.mp4";
 import logokk from "@/assets/kk5800.png";
+import preco from "@/assets/preco.png";
 
 const HeroSection = () => {
   const scrollToContact = () => {
@@ -64,7 +65,11 @@ const HeroSection = () => {
           transition={{ duration: 0.8, delay: 0.3 }}
           className="text-2xl md:text-3xl lg:text-4xl font-display font-semibold mb-10 tracking-tight"
         >
-          Casas a partir de 60.000.000 Kz{" "}
+          <img
+            src={preco}
+            alt="Urbanização KK580 - Vista Aérea"
+            className="w-full h-full preco"
+          />
         </motion.p>
 
         <motion.div

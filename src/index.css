@@ -255,6 +255,10 @@
   max-width: 50%;
   margin: 0 auto;
 }
+.preco {
+  max-width: 25%;
+  margin: 0 auto;
+}
 .logosite {
   max-width: 25%;
 }
